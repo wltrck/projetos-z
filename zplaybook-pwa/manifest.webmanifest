@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Z Playbook — Estratégia visual",
   "short_name": "Playbook",
-  "description": "Z Playbook v1.0.4 — ferramenta de uso geral para organizar território, rotina, carteira e indicadores.",
+  "description": "Z Playbook v1.0.5 — ferramenta de uso geral para organizar território, rotina, carteira e indicadores.",
   "lang": "pt-BR",
   "start_url": "./index.html",
   "scope": "./",

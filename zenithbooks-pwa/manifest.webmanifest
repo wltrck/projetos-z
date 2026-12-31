@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Zenith Books — Biblioteca pessoal",
   "short_name": "Books",
-  "description": "Zenith Books v0.1.1 — biblioteca pessoal offline de livros e áudios, coleções e estatísticas.",
+  "description": "Zenith Books v0.1.2 — biblioteca pessoal offline de livros e áudios, coleções e estatísticas.",
   "lang": "pt-BR",
   "start_url": "./index.html",
   "scope": "./",

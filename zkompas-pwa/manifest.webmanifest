@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Z Kompas — Decisões, não gastos",
   "short_name": "Kompas",
-  "description": "Z Kompas v1.1.0 — guia de decisões de uso geral: calibração, indicadores, tempo e alavancas.",
+  "description": "Z Kompas v1.1.1 — guia de decisões de uso geral: calibração, indicadores, tempo e alavancas.",
   "lang": "pt-BR",
   "start_url": "./index.html",
   "scope": "./",

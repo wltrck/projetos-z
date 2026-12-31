@@ -2,12 +2,14 @@
   "id": "./",
   "name": "ZPN — Z Polski Network",
   "short_name": "ZPN",
-  "description": "Z Polski Network v8.1.92 — CRM, simulações, catálogo e cálculo de bônus da operação Amway / Z Polski Network.",
+  "description": "Z Polski Network v8.1.93 — CRM, simulações, catálogo e cálculo de bônus da operação Amway / Z Polski Network.",
   "lang": "pt-BR",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "display_override": ["standalone"],
+  "display_override": [
+    "standalone"
+  ],
   "background_color": "#112440",
   "theme_color": "#112440",
   "icons": [
