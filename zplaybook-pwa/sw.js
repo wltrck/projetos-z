@@ -1,4 +1,4 @@
-/* Z Playbook — Estratégia visual PWA v1.0.4 — cache-first somente dentro do escopo do app. */
+/* Z Playbook — Estratégia visual PWA v1.0.5 — cache-first somente dentro do escopo do app. */
 const VERSION = 'zplaybook-pwa-v1-0-4';
 const CACHE = VERSION + '-shell';
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icons/zplaybook-128.png", "./icons/zplaybook-192.png", "./icons/zplaybook-512.png", "./vendor/fontawesome/css/all.min.css", "./vendor/fonts/inter.css"];

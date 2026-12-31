@@ -1,5 +1,5 @@
-/* ZPN PWA v8.1.92 — cache-first somente dentro do escopo do app. */
-const VERSION = 'zpn-pwa-v8-1-92';
+/* ZPN PWA v8.1.93 — cache-first somente dentro do escopo do app. */
+const VERSION = 'zpn-pwa-v8-1-93';
 const CACHE = VERSION + '-shell';
 const CORE = [
   './',
@@ -56,5 +56,5 @@ self.addEventListener('fetch', event => {
   })());
 });
 
-/* A v8.1.92 não depende de CDNs externos; mensagem mantida só por compatibilidade. */
+/* A v8.1.93 não depende de CDNs externos; mensagem mantida só por compatibilidade. */
 self.addEventListener('message', () => {});

@@ -209,7 +209,7 @@
   /* ---------- versão e links a partir das Releases ---------- */
   var scoped = Array.prototype.slice.call(document.querySelectorAll('[data-release-prefix]'));
   if (scoped.length) {
-    fetch('https://api.github.com/repos/wltrck/projetos-z/releases?per_page=100')
+    fetch('https://api.github.com/repos/fabiowltrck/zpn-apps/releases?per_page=100')
       .then(function (r) { return r.ok ? r.json() : Promise.reject(new Error('api')); })
       .then(function (list) {
         scoped.forEach(function (scope) {

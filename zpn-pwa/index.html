@@ -6518,7 +6518,7 @@ html+='<div class="cap-story-insights">'+esc(note)+(hideIDs?' Identificadores oc
 async function refresh(){try{records=(await read()).filter(x=>/^\d{6}$/.test(String(x.month))&&Array.isArray(x.rows)).sort((a,b)=>String(a.month).localeCompare(String(b.month)));render()}catch(e){Q('cap-story-output').textContent='Falha ao consultar o histórico: '+e.message}}
 root.querySelectorAll('[data-story]').forEach(b=>b.addEventListener('click',()=>{view=b.dataset.story;root.querySelectorAll('[data-story]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));render()}));['cl-window','cap-month-a','cap-month-b','cap-ids','cap-numbers'].forEach(id=>Q(id)?.addEventListener('change',render));Q('cap-refresh')?.addEventListener('click',()=>setTimeout(refresh,300));window.addEventListener('focus',refresh);
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',refresh,{once:true});else refresh();
-window.ZPNExecutiveStory=Object.freeze({summarize:build,version:'8.1.92'});
+window.ZPNExecutiveStory=Object.freeze({summarize:build,version:'8.1.93'});
 })();</script><script id="zpn864-fiscal-movement-js">
 (function(){'use strict';
 const $=id=>document.getElementById(id), panel=$('zpn864-fiscal');if(!panel)return;

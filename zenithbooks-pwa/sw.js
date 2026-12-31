@@ -1,4 +1,4 @@
-/* Zenith Books — Biblioteca pessoal PWA v0.1.1 — cache-first somente dentro do escopo do app. */
+/* Zenith Books — Biblioteca pessoal PWA v0.1.2 — cache-first somente dentro do escopo do app. */
 const VERSION = 'zenithbooks-pwa-v0-1-1';
 const CACHE = VERSION + '-shell';
 const CORE = ["./", "./index.html", "./app.js", "./manifest.webmanifest", "./icons/logo-z.png", "./icons/icon-192.png", "./icons/icon-256.png", "./icons/icon-512.png", "./icons/audio-generic.png", "./icons/audio-spotify.png", "./icons/audio-youtube.png"];

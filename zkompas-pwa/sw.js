@@ -1,4 +1,4 @@
-/* Z Kompas — Decisões, não gastos PWA v1.1.0 — cache-first somente dentro do escopo do app. */
+/* Z Kompas — Decisões, não gastos PWA v1.1.1 — cache-first somente dentro do escopo do app. */
 const VERSION = 'zkompas-pwa-v1-1-0';
 const CACHE = VERSION + '-shell';
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icons/zkompas-128.png", "./icons/zkompas-192.png", "./icons/zkompas-512.png", "./vendor/fontawesome/css/all.min.css", "./vendor/fonts/inter.css"];

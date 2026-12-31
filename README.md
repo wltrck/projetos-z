@@ -1,6 +1,6 @@
 # Projetos Z — site de downloads
 
-Site estático publicado com **GitHub Pages** em `https://wltrck.github.io/projetos-z/`.
+Site estático publicado com **GitHub Pages** em `https://fabiowltrck.github.io/zpn-apps/`.
 
 ## Estrutura
 
@@ -58,7 +58,7 @@ uso geral — o texto foi escrito para não sugerir o contrário.
 ## Como atualizar para uma nova versão
 
 1. Gere o novo `.AppImage` e o `.sha256` no build do app.
-2. Crie uma Release em `wltrck/projetos-z` (tag ex.: `zpn-v8.1.93`) e envie os dois arquivos.
+2. Crie uma Release em `fabiowltrck/zpn-apps` (tag ex.: `zpn-v8.1.93`) e envie os dois arquivos.
 3. Edite o card do app em `index.html` e a página em `<app>/index.html`:
    - badge de versão (`vX.Y.Z`)
    - links de download e SHA-256 com a nova tag
@@ -79,7 +79,7 @@ sha256sum -c ZPN-8.1.92-x86_64.AppImage.sha256
 
 ## Publicação (referência)
 
-- Repo: `wltrck/projetos-z` (público)
+- Repo: `fabiowltrck/zpn-apps` (público)
 - Pages: branch `main`, pasta `/ (root)`
 - Releases: uma por app/versão, com o `.AppImage` e o `.sha256`
 - Tags atuais: `zpn-v8.1.92`, `zplaybook-v1.0.4`, `zenithbooks-v0.1.1`,
