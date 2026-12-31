@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "ZPN — Z Polski Network",
+  "short_name": "ZPN",
+  "description": "Z Polski Network v8.1.92 — CRM, simulações, catálogo e cálculo de bônus da operação Amway / Z Polski Network.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone"],
+  "background_color": "#112440",
+  "theme_color": "#112440",
+  "icons": [
+    {
+      "src": "./icons/zpn-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/zpn-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/zpn-apple-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
